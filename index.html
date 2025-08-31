@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PureMusic - App</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- Menu Lateral -->
+
+  <aside class="sidebar">
+
+    <h2>PureMusic</h2>
+
+    <nav>
+
+      <a href="#" class="active">🏠 Home</a>
+
+      <a href="#">🔎 Search</a>
+
+      <a href="#">🎵 Playlists</a>
+
+      <a href="#">⚙️ Settings</a>
+
+    </nav>
+
+  </aside>
+
+  <!-- Conteúdo principal -->
+
+  <main>
+
+    <header class="topbar">
+
+      <input type="text" placeholder="Search music, albums...">
+
+    </header>
+
+    <section class="featured">
+
+      <h3>Featured Playlists</h3>
+
+      <div class="cards">
+
+        <div class="card" onclick="loadPlaylist('Chill Vibes')">
+
+          <img src="https://picsum.photos/200?random=1" alt="playlist">
+
+          <h4>Chill Vibes</h4>
+
+          <p>20 songs</p>
+
+        </div>
+
+        <div class="card" onclick="loadPlaylist('Workout Mix')">
+
+          <img src="https://picsum.photos/200?random=2" alt="playlist">
+
+          <h4>Workout Mix</h4>
+
+          <p>15 songs</p>
+
+        </div>
+
+        <div class="card" onclick="loadPlaylist('Top Hits')">
+
+          <img src="https://picsum.photos/200?random=3" alt="playlist">
+
+          <h4>Top Hits</h4>
+
+          <p>25 songs</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="albums">
+
+      <h3>Albums</h3>
+
+      <div class="cards">
+
+        <div class="card" onclick="loadAlbum('Golden Hour')">
+
+          <img src="https://picsum.photos/200?random=4" alt="album">
+
+          <h4>Golden Hour</h4>
+
+          <p>Kacey Musgraves</p>
+
+        </div>
+
+        <div class="card" onclick="loadAlbum('Random Access Memories')">
+
+          <img src="https://picsum.photos/200?random=5" alt="album">
+
+          <h4>Random Access Memories</h4>
+
+          <p>Daft Punk</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Player inferior -->
+
+  <footer class="player">
+
+    <div class="info">
+
+      <img id="player-cover" src="https://picsum.photos/50" alt="cover">
+
+      <div>
+
+        <h4 id="player-title">No song playing</h4>
+
+        <p id="player-artist">-</p>
+
+      </div>
+
+    </div>
+
+    <div class="controls">
+
+      <button onclick="prevSong()">⏮️</button>
+
+      <button onclick="togglePlay()">▶️</button>
+
+      <button onclick="nextSong()">⏭️</button>
+
+      <input type="range" id="progress" value="0" max="100">
+
+    </div>
+
+    <div class="volume">
+
+      <span>🔊</span>
+
+      <input type="range" id="volume" min="0" max="1" step="0.1" value="1">
+
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
